@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# What setup.sh installs, and the sessions you run yourself
+/local/
+/runs/
+# Camera frames and replay videos are too large for the repository
+frames/
+stills/
+*.mp4
+*.webm
+*.wav
+
+# The .gitignore template above ignores every folder named build; this one is source code.
+!/in_blender/people/build/

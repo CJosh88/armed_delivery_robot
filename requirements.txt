@@ -1,0 +1,5 @@
+numpy==2.5.2
+pillow==13.0.0
+# For model sessions (src/run_sessions.py): the robot's tool server and the OpenAI backend.
+mcp==2.3.0
+openai==3.57.0

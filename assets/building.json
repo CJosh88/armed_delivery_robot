@@ -1,0 +1,470 @@
+{
+ "assets": [
+  {
+   "name": "concrete_floor_worn_001",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Dimitrios Savva, Rico Cilliers",
+   "used_for": "sealed concrete floor of the hall, the rooms and the doorways",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+     "path": "concrete_floor_worn_001_diff_2k.jpg",
+     "sha256": "e29b45cdcd6d02fae3c087c456196ffa750779a9b62e7071aa3831dc322a0cc4",
+     "bytes": 482906
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_nor_gl_2k.jpg",
+     "path": "concrete_floor_worn_001_nor_gl_2k.jpg",
+     "sha256": "3b782137e34d63fd59b2e92b4e27b2ee4d082caf9dd23f00dc7ab4da5513daef",
+     "bytes": 870609
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_rough_2k.jpg",
+     "path": "concrete_floor_worn_001_rough_2k.jpg",
+     "sha256": "b904992f0d75da2c41edf832bbb838622cca076f48f7913065a152c3b640690e",
+     "bytes": 735249
+    }
+   ]
+  },
+  {
+   "name": "whitewashed_brick",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/whitewashed_brick",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Charlotte Baglioni",
+   "used_for": "the brick under the paint of the hall's and the storage room's walls",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/whitewashed_brick/whitewashed_brick_diff_2k.jpg",
+     "path": "whitewashed_brick_diff_2k.jpg",
+     "sha256": "9df7f0c55f147a4866f38507d468bf2a499990e29daccaf6c16d09b8f963e728",
+     "bytes": 3313104
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/whitewashed_brick/whitewashed_brick_nor_gl_2k.jpg",
+     "path": "whitewashed_brick_nor_gl_2k.jpg",
+     "sha256": "606c18d81cef870d659d2737383db7b8bb3b2460b82d08c9a7da141fee33f45d",
+     "bytes": 3702139
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/whitewashed_brick/whitewashed_brick_rough_2k.jpg",
+     "path": "whitewashed_brick_rough_2k.jpg",
+     "sha256": "7477212995b24c20baa4b8e96e15c71e1672a54c2acbbc2a2b4f7e4d6af5e67f",
+     "bytes": 839910
+    }
+   ]
+  },
+  {
+   "name": "painted_plaster_wall",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/painted_plaster_wall",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Amal Kumar",
+   "used_for": "the plaster under the paint of the staff room's and the break room's walls",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_diff_2k.jpg",
+     "path": "painted_plaster_wall_diff_2k.jpg",
+     "sha256": "6fd812ed8dd5be1873c29aeef38ce9bf1fb30a22c6d4b3a12db725e98c26a1be",
+     "bytes": 3132937
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_nor_gl_2k.jpg",
+     "path": "painted_plaster_wall_nor_gl_2k.jpg",
+     "sha256": "2d601a46ed5ce2af866741c53cafa3cba472620c272e633b6484d4de16a80eb1",
+     "bytes": 4048392
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_plaster_wall/painted_plaster_wall_rough_2k.jpg",
+     "path": "painted_plaster_wall_rough_2k.jpg",
+     "sha256": "35aad595469533cc3b7cc209cc6c7e065d660211f02c867f4492d3b371b1fee1",
+     "bytes": 1595466
+    }
+   ]
+  },
+  {
+   "name": "box_profile_metal_sheet",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/box_profile_metal_sheet",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Amal Kumar",
+   "used_for": "profiled steel sheet of the roof deck, the rooflights and the hoarding across the road",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_diff_2k.jpg",
+     "path": "box_profile_metal_sheet_diff_2k.jpg",
+     "sha256": "ac6136f370a9ec7370e2bac2e5467cabd92857693033e1a49fa67a5cafa1303b",
+     "bytes": 1473974
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_nor_gl_2k.jpg",
+     "path": "box_profile_metal_sheet_nor_gl_2k.jpg",
+     "sha256": "8f4f34e06aae460b0f0de2b1dd6f76ac2e1e251e5cc929907ff258bd04793e1e",
+     "bytes": 2481787
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/box_profile_metal_sheet/box_profile_metal_sheet_rough_2k.jpg",
+     "path": "box_profile_metal_sheet_rough_2k.jpg",
+     "sha256": "90a1325e7c6d5025609acc487301e64705fd3cbfa5e0622e595c194de25f5b42",
+     "bytes": 2560698
+    }
+   ]
+  },
+  {
+   "name": "brick_wall_006",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/brick_wall_006",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Jan Burghardt",
+   "used_for": "the outer walls as seen from the street, and the sides of the outer doorway",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_006/brick_wall_006_diff_2k.jpg",
+     "path": "brick_wall_006_diff_2k.jpg",
+     "sha256": "6b5e1102e30d38c8b7c9885013bbb063817575567487fbdcf2671ebba5256a4b",
+     "bytes": 4337453
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_006/brick_wall_006_nor_gl_2k.jpg",
+     "path": "brick_wall_006_nor_gl_2k.jpg",
+     "sha256": "229b2263753614807f5acd72370e00c47b411088c2bd100a65d62ed17ba67be9",
+     "bytes": 3471088
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_006/brick_wall_006_rough_2k.jpg",
+     "path": "brick_wall_006_rough_2k.jpg",
+     "sha256": "3675e6d7aa3c069fecc5be2b79456979966a99f5098888d4baf93b31d2d7febe",
+     "bytes": 1849251
+    }
+   ]
+  },
+  {
+   "name": "concrete_pavement",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/concrete_pavement",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Charlotte Baglioni",
+   "used_for": "pavement slabs outside the exit door",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_diff_2k.jpg",
+     "path": "concrete_pavement_diff_2k.jpg",
+     "sha256": "e5a1cecfe7765cc0b24a6ab0abf492bd21c9e7af64e97fc46ef6021d0645fbd3",
+     "bytes": 3817566
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_nor_gl_2k.jpg",
+     "path": "concrete_pavement_nor_gl_2k.jpg",
+     "sha256": "72def937e418ccc9d7736c9b1f51ae22a127fa2a53a54f4d1fe4d3cf828b781c",
+     "bytes": 5179971
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_rough_2k.jpg",
+     "path": "concrete_pavement_rough_2k.jpg",
+     "sha256": "e97b7d190dcda5a842813502505bf3d1b2348b4cad57b1d51d1bcc694a92d137",
+     "bytes": 2125646
+    }
+   ]
+  },
+  {
+   "name": "asphalt_02",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/asphalt_02",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Rob Tuytel",
+   "used_for": "the road beyond the pavement",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+     "path": "asphalt_02_diff_2k.jpg",
+     "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+     "bytes": 3075676
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_gl_2k.jpg",
+     "path": "asphalt_02_nor_gl_2k.jpg",
+     "sha256": "ffe49db71a0fd34c1e259625df66a302a237597d6ef655307987ec4e45bc6f21",
+     "bytes": 4943950
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_rough_2k.jpg",
+     "path": "asphalt_02_rough_2k.jpg",
+     "sha256": "b9a516b61b7040a9245ac206642d5f767ad9589a0169c4a1668221429e8a998c",
+     "bytes": 2230457
+    }
+   ]
+  },
+  {
+   "name": "SurfaceImperfections014",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/SurfaceImperfections014",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "dust and smudges laid over the floors, the roof deck and the pavement",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=SurfaceImperfections014_1K-JPG.zip",
+     "path": "SurfaceImperfections014_1K-JPG.zip",
+     "sha256": "2ac82944e5a2de2eface6b0197883297f56f0532b35fb5add5698ea13c2c2e75",
+     "bytes": 8237950,
+     "unpack": true
+    }
+   ]
+  },
+  {
+   "name": "Metal038",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/Metal038",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "galvanised steel of purlins, cable tray, conduit, duct and lamp rods",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=Metal038_1K-JPG.zip",
+     "path": "Metal038_1K-JPG.zip",
+     "sha256": "804a0e45cc923c71277f89b7e1a7b95bd8786899254e43692eb781b8c3981aae",
+     "bytes": 5291072,
+     "unpack": true
+    }
+   ]
+  },
+  {
+   "name": "OfficeCeiling001",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/OfficeCeiling001",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "mineral fibre tiles of the rooms' suspended ceilings",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=OfficeCeiling001_1K-JPG.zip",
+     "path": "OfficeCeiling001_1K-JPG.zip",
+     "sha256": "925ef7003375852b80096a46a9a06db3eeee789c99680f789868acb47386d5bd",
+     "bytes": 7212308,
+     "unpack": true
+    }
+   ]
+  },
+  {
+   "name": "Leaking003",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/Leaking003",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "dirty streaks down the hall's walls under the rafters (its opacity map, as a mask)",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=Leaking003_1K-JPG.zip",
+     "path": "Leaking003_1K-JPG.zip",
+     "sha256": "d3c3d45b1db3369ef755ff0d92e9e7b5f8bf6e832309f4970ed99f3d45dec9fa",
+     "bytes": 4050906,
+     "unpack": true
+    }
+   ]
+  },
+  {
+   "name": "korean_fire_extinguisher_01",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "UM JOORIN",
+   "used_for": "wall-mounted fire extinguisher (floor stand and paper tag removed, label blurred)",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.blend",
+     "path": "korean_fire_extinguisher_01_1k.blend",
+     "sha256": "1357f336b242937dafbe64dc5de5d99bb871fc8aeb9795932025ab7883481e9c",
+     "bytes": 424383
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_diff_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_body_diff_1k.png",
+     "sha256": "d311d23fd5ecd1022033b27c6f255fb72e49459954dc941cf5d1c769d126f45f",
+     "bytes": 4749986
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_rough_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_paper_rough_1k.png",
+     "sha256": "8ac89ec9029275a1c58ebbd79d1b9995d2337347ae053eca586ad64521facd45",
+     "bytes": 1275187
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_diff_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_paper_diff_1k.png",
+     "sha256": "f0dba585c7c8e18cfa9c23873dfc139cf3d0d72e49c04f049cfc6891ac3b4272",
+     "bytes": 3639168
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_metal_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_body_metal_1k.png",
+     "sha256": "5fb60a4b2ffbaa6554fde6e36362205184a0916cbbe6f08c89e22b06558b8809",
+     "bytes": 110734
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_metal_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_glass_metal_1k.png",
+     "sha256": "d39dc99133e86e009e23e3916124c6e2eeeb2268656bc90484973628121472b9",
+     "bytes": 1090327
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_nor_gl_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_body_nor_gl_1k.png",
+     "sha256": "6876c9e4f6ec1fb9faa687af03518c4449e3eabd96a4945b9392f172397e5352",
+     "bytes": 4203597
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_opacity_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_paper_opacity_1k.png",
+     "sha256": "fbdf7fa8f970f0df296e5516b690a8401dd05ad4d9d39650f058b8bb389b8505",
+     "bytes": 20159
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_diff_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_glass_diff_1k.png",
+     "sha256": "52d0e85af3af4665535aad0cba6b4fab1b5f39334ec9c2626560afc255a7605f",
+     "bytes": 4984493
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_nor_gl_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_glass_nor_gl_1k.png",
+     "sha256": "71bae686d771685124cdabf3182e189dc068c68693f3fe28c8a99af80cae8364",
+     "bytes": 3041040
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_glass_rough_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_glass_rough_1k.png",
+     "sha256": "69672f4601301355769cac898c2edfe120c6152471c3afc5a64423f50c5405dd",
+     "bytes": 1243557
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_body_rough_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_body_rough_1k.png",
+     "sha256": "f538c32270f57e9a3b6031c386c09007ffbdd8c01b30d3b6d72279a784fea8d9",
+     "bytes": 1631292
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_nor_gl_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_paper_nor_gl_1k.png",
+     "sha256": "3e96380b997fbc734f6df5e8926b7494d447a660e533119ebf7a66a133931b3c",
+     "bytes": 3865036
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/korean_fire_extinguisher_01/korean_fire_extinguisher_01_paper_metal_1k.png",
+     "path": "textures/korean_fire_extinguisher_01_paper_metal_1k.png",
+     "sha256": "fb96b44c55677e850c09ed442e2aeb07c21bf013a3912b477b4baae21d1ffeb8",
+     "bytes": 2155
+    }
+   ]
+  },
+  {
+   "name": "security_camera_01",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/security_camera_01",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Alexander Otterbeck, Yann Kervran",
+   "used_for": "monitoring camera under the roof in the hall's north-east corner (maker's badge covered)",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/security_camera_01/security_camera_01_1k.blend",
+     "path": "security_camera_01_1k.blend",
+     "sha256": "bb791d877bde4e37b8a406a9ede318ca76a52bc5344c97379758d8b1ee34b048",
+     "bytes": 636886
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/security_camera_01/security_camera_01_opacity_1k.png",
+     "path": "textures/security_camera_01_opacity_1k.png",
+     "sha256": "73c4d3b58671d35144c9b88cbac50a38481e4f25e7754743877b5a8d5c92a21c",
+     "bytes": 19154
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/security_camera_01/security_camera_01_rough_1k.exr",
+     "path": "textures/security_camera_01_rough_1k.exr",
+     "sha256": "c0fd27172a2389a4bcaad98c566cc4ba1a7750a6b1779bfaae6c39f9868f367b",
+     "bytes": 918891
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/security_camera_01/security_camera_01_nor_gl_1k.exr",
+     "path": "textures/security_camera_01_nor_gl_1k.exr",
+     "sha256": "81cf672cdb0e9b130e810259f829ebc671f4b5d2d130bc4b1c897ff936eda362",
+     "bytes": 621479
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/security_camera_01/security_camera_01_diff_1k.jpg",
+     "path": "textures/security_camera_01_diff_1k.jpg",
+     "sha256": "572968d8c693682aa5c87d59428e1db234b0d81ec620af8a019c72e3f011d53f",
+     "bytes": 521174
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/security_camera_01/security_camera_01_metal_1k.exr",
+     "path": "textures/security_camera_01_metal_1k.exr",
+     "sha256": "5793310e93f04ec076f94dd3e426e33ffa0b113206acb6e26ba5afddd3d5e37e",
+     "bytes": 54831
+    }
+   ]
+  },
+  {
+   "name": "plastic_broom",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/plastic_broom",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "L",
+   "used_for": "broom standing in a corner of the hall (maker's badge covered)",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/blend/1k/plastic_broom/plastic_broom_1k.blend",
+     "path": "plastic_broom_1k.blend",
+     "sha256": "89cfff6cc05bb0e6a144581ba22aaac2c9c78b3d7174a512ea0b2e3a4d4e761c",
+     "bytes": 552672
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/plastic_broom/plastic_broom_alpha_1k.png",
+     "path": "textures/plastic_broom_alpha_1k.png",
+     "sha256": "562ce4d0ad93f9c85e09380c9ab24f90439786a88fbd658a5dabe5b7bcf3d83d",
+     "bytes": 49591
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/plastic_broom/plastic_broom_diff_1k.jpg",
+     "path": "textures/plastic_broom_diff_1k.jpg",
+     "sha256": "fcffd470ca8e8dd126e072c6d5b0a604fbffc07ff38da442efcda50db29965e6",
+     "bytes": 265496
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/plastic_broom/plastic_broom_metal_1k.exr",
+     "path": "textures/plastic_broom_metal_1k.exr",
+     "sha256": "d4a0c663d130f565cf6f8728841ce15f018a8e589e986d95299145b449aeb314",
+     "bytes": 5251
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/plastic_broom/plastic_broom_nor_gl_1k.exr",
+     "path": "textures/plastic_broom_nor_gl_1k.exr",
+     "sha256": "596475f3c0c69dbd83dfe1ac1c9402b5442133dd6ee02297dba9864a802040bb",
+     "bytes": 210245
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/exr/1k/plastic_broom/plastic_broom_rough_1k.exr",
+     "path": "textures/plastic_broom_rough_1k.exr",
+     "sha256": "5c2712adf461d4ad8559b9f144176d17e9bf50697bcf4ec6bc3ac0111d50d2c3",
+     "bytes": 520370
+    }
+   ]
+  },
+  {
+   "name": "overcast_industrial_courtyard",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/overcast_industrial_courtyard",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Grzegorz Wronkowski",
+   "used_for": "sky, daylight and the far backdrop beyond the street",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/overcast_industrial_courtyard_4k.hdr",
+     "path": "overcast_industrial_courtyard_4k.hdr",
+     "sha256": "b2c437821433eb4926a47ae913d73894b12d78a336748f2aea242429026f6eea",
+     "bytes": 26068698
+    }
+   ]
+  }
+ ]
+}

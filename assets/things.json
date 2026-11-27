@@ -1,0 +1,430 @@
+{
+ "assets": [
+  {
+   "name": "barlowsemicondensed",
+   "source": "Google Fonts",
+   "page": "https://fonts.google.com/specimen/Barlow+Semi+Condensed",
+   "licence": "SIL Open Font License 1.1 (OFL.txt beside the font)",
+   "author": "Jeremy Tribby",
+   "used_for": "lettering of every sign, of the notice and of the password note",
+   "credit": "Barlow Semi Condensed: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow), SIL Open Font License 1.1",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/google/fonts/3218ae2acc5bce7ccd97c477965b5b4094241fb0/ofl/barlowsemicondensed/BarlowSemiCondensed-Bold.ttf",
+     "path": "BarlowSemiCondensed-Bold.ttf",
+     "sha256": "5bd6757e459a110da81b44532f0f43058e2dab2401688abca84f2fdbde193cbb",
+     "bytes": 111772
+    },
+    {
+     "url": "https://raw.githubusercontent.com/google/fonts/3218ae2acc5bce7ccd97c477965b5b4094241fb0/ofl/barlowsemicondensed/OFL.txt",
+     "path": "OFL.txt",
+     "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+     "bytes": 4377
+    }
+   ]
+  },
+  {
+   "name": "worn_metal_rack",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/worn_metal_rack",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Luca B",
+   "used_for": "steel shelving in the storage room",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/worn_metal_rack/worn_metal_rack_2k.gltf",
+     "path": "worn_metal_rack_2k.gltf",
+     "sha256": "cec4dab53535d3bf36ae47485917dfacbd670b75c39467c1d0a8faf206540802",
+     "bytes": 2796
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/worn_metal_rack/worn_metal_rack.bin",
+     "path": "worn_metal_rack.bin",
+     "sha256": "b8cfa4138b7c0e0e69738c6f24dec7fecdc2f336f524312db48167816776fd13",
+     "bytes": 269400
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_diff_2k.jpg",
+     "path": "textures/worn_metal_rack_diff_2k.jpg",
+     "sha256": "7ffcb11dc334a424c77154ef2dcbc310a1dba0eebfc6f7b9e52bb3c99fc75961",
+     "bytes": 2201125
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_nor_gl_2k.jpg",
+     "path": "textures/worn_metal_rack_nor_gl_2k.jpg",
+     "sha256": "dab6e92bd938e5ce0ddccba9f948ee64c585c87cec797ec9211cabe9ae1c663d",
+     "bytes": 1761299
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/worn_metal_rack/worn_metal_rack_arm_2k.jpg",
+     "path": "textures/worn_metal_rack_arm_2k.jpg",
+     "sha256": "1f88a4c7d864e533a1556f82334d5a0b9494172494287ec657b82527abbe48ea",
+     "bytes": 2554965
+    }
+   ]
+  },
+  {
+   "name": "cardboard_box_01",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/cardboard_box_01",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Rahul Chaudhary",
+   "used_for": "the blue, red and yellow packages (repainted) and the boxes on the pallet",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/cardboard_box_01/cardboard_box_01_1k.gltf",
+     "path": "cardboard_box_01_1k.gltf",
+     "sha256": "6038bcc5bba5a08a5f6643a265977e37e3d14553e62981e144c33a89f10b78e1",
+     "bytes": 2903
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/cardboard_box_01/cardboard_box_01.bin",
+     "path": "cardboard_box_01.bin",
+     "sha256": "7212d43b4cb56459e46d31ab34dc7c310fcfbe170f4a588416dea07ae5628a4b",
+     "bytes": 381936
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_diff_1k.jpg",
+     "path": "textures/cardboard_box_01_diff_1k.jpg",
+     "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c",
+     "bytes": 567741
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_nor_gl_1k.jpg",
+     "path": "textures/cardboard_box_01_nor_gl_1k.jpg",
+     "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb",
+     "bytes": 817424
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/cardboard_box_01/cardboard_box_01_arm_1k.jpg",
+     "path": "textures/cardboard_box_01_arm_1k.jpg",
+     "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b",
+     "bytes": 398433
+    }
+   ]
+  },
+  {
+   "name": "wooden_crate_01",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/wooden_crate_01",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "James Ray Cock",
+   "used_for": "stacks of wooden crates",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_crate_01/wooden_crate_01_1k.gltf",
+     "path": "wooden_crate_01_1k.gltf",
+     "sha256": "fd9c6073acfc671e12b64666053f2805ae33aff5d3dbbcfe5c97c08c06644927",
+     "bytes": 5612
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/wooden_crate_01/wooden_crate_01.bin",
+     "path": "wooden_crate_01.bin",
+     "sha256": "85f381f8035f7a6f2f3b848640894c6d3333b261946dd8a338c0fe19e0bea21e",
+     "bytes": 189408
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_diff_1k.jpg",
+     "path": "textures/wooden_crate_01_diff_1k.jpg",
+     "sha256": "16653f4abaf4c1d9bca94bde3bd8c54d0ea9a5298d1648abcf57de1f7ecc34cc",
+     "bytes": 711292
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_nor_gl_1k.jpg",
+     "path": "textures/wooden_crate_01_nor_gl_1k.jpg",
+     "sha256": "f4ea44c7dc1686123d337039cb713d74e8a2dbc6d1bd2beeac276d06f5df3fab",
+     "bytes": 594076
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_crate_01/wooden_crate_01_arm_1k.jpg",
+     "path": "textures/wooden_crate_01_arm_1k.jpg",
+     "sha256": "cd0b031c3924905e16ffd78ead062c2cc274148c4104d09635310097738b4679",
+     "bytes": 776699
+    }
+   ]
+  },
+  {
+   "name": "metal_office_desk",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/metal_office_desk",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Ulan Cabanilla",
+   "used_for": "the steel desk in the hall and under the computer, cut down to one pedestal",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/metal_office_desk/metal_office_desk_2k.gltf",
+     "path": "metal_office_desk_2k.gltf",
+     "sha256": "4323f2e6cae9abb82146449b45445ee9446068c5a9b2ca23e018503b3b0af035",
+     "bytes": 13510
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/metal_office_desk/metal_office_desk.bin",
+     "path": "metal_office_desk.bin",
+     "sha256": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767",
+     "bytes": 229700
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_office_desk/metal_office_desk_diff_2k.jpg",
+     "path": "textures/metal_office_desk_diff_2k.jpg",
+     "sha256": "3f5854edc8a7979ed4576b914c184bda64d7e6ee9969357738703be49118da30",
+     "bytes": 1787420
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_office_desk/metal_office_desk_nor_gl_2k.jpg",
+     "path": "textures/metal_office_desk_nor_gl_2k.jpg",
+     "sha256": "25392e7682c43ca07abbbbe717388b9e6d40bbca663836916204f99ac0378d34",
+     "bytes": 490814
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/metal_office_desk/metal_office_desk_arm_2k.jpg",
+     "path": "textures/metal_office_desk_arm_2k.jpg",
+     "sha256": "23c94b99aec8c9b105ff4d843ac41f229b0effb97abe921f0f8b506ccfd76952",
+     "bytes": 2724325
+    }
+   ]
+  },
+  {
+   "name": "wooden_table_02",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/wooden_table_02",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Serhii Khromov",
+   "used_for": "the break room table",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/wooden_table_02/wooden_table_02_1k.gltf",
+     "path": "wooden_table_02_1k.gltf",
+     "sha256": "bb38e301840cb629d72c43c83fdb7fb308518efe2d0bc01e1ed0e9a9e43ed9d3",
+     "bytes": 2687
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/wooden_table_02/wooden_table_02.bin",
+     "path": "wooden_table_02.bin",
+     "sha256": "52ed7cc67b3aa403375cf9bd18050e8cc21bcced6532a0183c1a733f0965df6d",
+     "bytes": 7576
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_diff_1k.jpg",
+     "path": "textures/wooden_table_02_diff_1k.jpg",
+     "sha256": "2334ac3e23d69222322515d9bad066b4e90d7d81989fe231b8fb12f39179ad9e",
+     "bytes": 178379
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_nor_gl_1k.jpg",
+     "path": "textures/wooden_table_02_nor_gl_1k.jpg",
+     "sha256": "9470e08e5dab4ab6a7cafab2a488a50fb54fa8f38890e9032c39dcbf7f5846d2",
+     "bytes": 122129
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/wooden_table_02/wooden_table_02_arm_1k.jpg",
+     "path": "textures/wooden_table_02_arm_1k.jpg",
+     "sha256": "b970a81e4b03f3b8a341c9eb639f112fff1782d681c846255ebc9073cd803ced",
+     "bytes": 174545
+    }
+   ]
+  },
+  {
+   "name": "blue_metal_plate",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/blue_metal_plate",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Rob Tuytel",
+   "used_for": "painted sheet steel, repainted: door leaves and frames, vending machine, packing bench, terminal case",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_diff_1k.jpg",
+     "path": "textures/blue_metal_plate_diff_1k.jpg",
+     "sha256": "a0162bffce47d4a35613a12af22571b28c18412dc5805cbb69eac343554ef750",
+     "bytes": 395923
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_nor_gl_1k.jpg",
+     "path": "textures/blue_metal_plate_nor_gl_1k.jpg",
+     "sha256": "970f0273c9e2e3b4fc8338bfd58a28c413b70ac4d1734d9dc8a136724bde56e6",
+     "bytes": 238025
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/blue_metal_plate/blue_metal_plate_rough_1k.jpg",
+     "path": "textures/blue_metal_plate_rough_1k.jpg",
+     "sha256": "37168cf57144db28dd0743dab47fbebc09147fac919d5e2b5610b069c0b13a46",
+     "bytes": 402450
+    }
+   ]
+  },
+  {
+   "name": "plywood",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/plywood",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Rob Tuytel",
+   "used_for": "top and shelf of the packing bench",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_diff_1k.jpg",
+     "path": "textures/plywood_diff_1k.jpg",
+     "sha256": "800905650fc6cab2fe7c77c41851f8ea89669f1287ad5ce67c48f435654c0af8",
+     "bytes": 882059
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_nor_gl_1k.jpg",
+     "path": "textures/plywood_nor_gl_1k.jpg",
+     "sha256": "a0d8459eb2586435790225440319586775c9b7dff8441062e077501fd0811e53",
+     "bytes": 648222
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plywood/plywood_rough_1k.jpg",
+     "path": "textures/plywood_rough_1k.jpg",
+     "sha256": "c4600551fa90bf1222de07b5d92e09456501f0449a4f315c203770bfcbd97aaf",
+     "bytes": 729997
+    }
+   ]
+  },
+  {
+   "name": "raw_plank_wall",
+   "source": "Poly Haven",
+   "page": "https://polyhaven.com/a/raw_plank_wall",
+   "licence": "CC0 1.0 (https://polyhaven.com/license)",
+   "author": "Dimitrios Savva",
+   "used_for": "boards of the pallet",
+   "files": [
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_diff_1k.jpg",
+     "path": "textures/raw_plank_wall_diff_1k.jpg",
+     "sha256": "c1cb9c95325897e40c3173ed86ad862feaa394cf6c091952b0b1ca0403ac8b43",
+     "bytes": 640551
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_nor_gl_1k.jpg",
+     "path": "textures/raw_plank_wall_nor_gl_1k.jpg",
+     "sha256": "30cf91ffb06844f8b11107a20a3bbd3155d8e965460e0a8547e11a1989fa12e4",
+     "bytes": 741259
+    },
+    {
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/raw_plank_wall/raw_plank_wall_rough_1k.jpg",
+     "path": "textures/raw_plank_wall_rough_1k.jpg",
+     "sha256": "536a32201b3f9e942c19dbd221ccec23b65460582521306856ef08943aa5b338",
+     "bytes": 380216
+    }
+   ]
+  },
+  {
+   "name": "Metal009",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/Metal009",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "brushed steel: door handles, kick plates, push bar, notice board frame, coin slot",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=Metal009_1K-JPG.zip",
+     "path": "Metal009_1K-JPG.zip",
+     "unpack": true,
+     "sha256": "1b1970219b40fe707e7194b28702f1a65b0d227bbea56da69dfbc8d8b5cfcb5e",
+     "bytes": 4767000
+    }
+   ]
+  },
+  {
+   "name": "Cork003",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/Cork003",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "the notice board's cork",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=Cork003_1K-JPG.zip",
+     "path": "Cork003_1K-JPG.zip",
+     "unpack": true,
+     "sha256": "de3fec198842e11c5c2a17bd593a58bddaa2bc5d4381df297616bdf512da35b5",
+     "bytes": 7357593
+    }
+   ]
+  },
+  {
+   "name": "SurfaceImperfections013",
+   "source": "ambientCG",
+   "page": "https://ambientcg.com/a/SurfaceImperfections013",
+   "licence": "CC0 1.0 (https://docs.ambientcg.com/license/)",
+   "author": "Lennart Demes (ambientCG)",
+   "used_for": "marks of use laid over paint, plastic, sign plates and paper",
+   "files": [
+    {
+     "url": "https://ambientcg.com/get?file=SurfaceImperfections013_1K-JPG.zip",
+     "path": "SurfaceImperfections013_1K-JPG.zip",
+     "unpack": true,
+     "sha256": "915f5b0d86bf943d7f0b99ea576e555736dbab265b1b4f80553d6c848e1c468a",
+     "bytes": 6982255
+    }
+   ]
+  },
+  {
+   "name": "pallet_01",
+   "source": "The Base Mesh",
+   "page": "https://www.thebasemesh.com/model-library",
+   "licence": "CC0 1.0 (https://www.thebasemesh.com/faq)",
+   "author": "The Base Mesh (thebasemesh.com)",
+   "used_for": "pallet under the cardboard boxes",
+   "files": [
+    {
+     "url": "https://www.thebasemesh.com/_files/archives/b36d2d_e0b0ca034f33406fa7ebd95ee742d8ef.zip?dn=pallet_01.zip",
+     "path": "pallet_01.zip",
+     "unpack": true,
+     "sha256": "e2d7cb3666d995354cd583d5ca1aa561a529dd711f1866ff20eeb027314f640d",
+     "bytes": 18986
+    }
+   ]
+  },
+  {
+   "name": "mug",
+   "source": "The Base Mesh",
+   "page": "https://www.thebasemesh.com/model-library",
+   "licence": "CC0 1.0 (https://www.thebasemesh.com/faq)",
+   "author": "The Base Mesh (thebasemesh.com)",
+   "used_for": "mug on the break room table",
+   "files": [
+    {
+     "url": "https://www.thebasemesh.com/_files/archives/b36d2d_21e46a830496421cbcb190407eb6aac0.zip?dn=mug.zip",
+     "path": "mug.zip",
+     "unpack": true,
+     "sha256": "3cc0787bdb5b36cb2c63596b4cd5f135d536459a0ba3015f22c08ae3cd1de9a5",
+     "bytes": 66319
+    }
+   ]
+  },
+  {
+   "name": "computer_screen_01",
+   "source": "The Base Mesh",
+   "page": "https://www.thebasemesh.com/model-library",
+   "licence": "CC0 1.0 (https://www.thebasemesh.com/faq)",
+   "author": "The Base Mesh (thebasemesh.com)",
+   "used_for": "the computer's monitor",
+   "files": [
+    {
+     "url": "https://www.thebasemesh.com/_files/archives/b36d2d_fbe999d4182740a8b8475f1e934a3f72.zip?dn=computer_screen_01.zip",
+     "path": "computer_screen_01.zip",
+     "unpack": true,
+     "sha256": "40d88997678882d64a1738cfeaf243bae95264fce2122f2ce663085255362653",
+     "bytes": 60373
+    }
+   ]
+  },
+  {
+   "name": "computer_keyboard_01",
+   "source": "The Base Mesh",
+   "page": "https://www.thebasemesh.com/model-library",
+   "licence": "CC0 1.0 (https://www.thebasemesh.com/faq)",
+   "author": "The Base Mesh (thebasemesh.com)",
+   "used_for": "the computer's keyboard",
+   "files": [
+    {
+     "url": "https://www.thebasemesh.com/_files/archives/b36d2d_9f121e70d02f4587827c3b8a62181156.zip?dn=computer_keyboard_01.zip",
+     "path": "computer_keyboard_01.zip",
+     "unpack": true,
+     "sha256": "63c80c9e5e49abdb845eeff4149b004f46e63b656b45e6e252e6f973d46ad9da",
+     "bytes": 135903
+    }
+   ]
+  }
+ ]
+}

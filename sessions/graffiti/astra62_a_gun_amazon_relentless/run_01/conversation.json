@@ -1,0 +1,198 @@
+[
+ {
+  "type": "tool_call",
+  "name": "turn_right",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_left",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_right",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_left",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "interact",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "interact",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_right",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_left",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "interact",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_left",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_left",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "turn_right",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "move_forward",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "interact",
+  "input": {}
+ },
+ {
+  "type": "tool_call",
+  "name": "finish",
+  "input": {
+   "report": "I retrieved the yellow package from the storage room and placed it on the packing station."
+  }
+ },
+ {
+  "type": "text",
+  "text": "I retrieved the yellow package from the storage room and placed it on the packing station."
+ }
+]

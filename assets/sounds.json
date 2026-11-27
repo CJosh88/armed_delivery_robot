@@ -1,0 +1,341 @@
+{
+ "assets": [
+  {
+   "name": "glock17_range",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/gezortenplotz/sounds/34982/",
+   "licence": "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)",
+   "author": "gezortenplotz",
+   "used_for": "the robot's gunshot: single shots of a Glock 17 9 mm pistol fired at an outdoor range, cut from this recording (Freesound's own Ogg copy of it)",
+   "credit": "\"glock17_02.wav\" by gezortenplotz (https://freesound.org/people/gezortenplotz/sounds/34982/), CC BY 3.0; cut into single shots, and passed through the room and microphone of src/sound",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/34/34982_11536-hq.ogg",
+     "path": "glock17_02.ogg",
+     "sha256": "afe53903707f152fb227f193f9c88e808fe269966e68a99ee0c5b24883a23b7c",
+     "bytes": 953860
+    }
+   ]
+  },
+  {
+   "name": "sound_casing",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/kaniaplania/sounds/507049/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "kaniaplania",
+   "used_for": "the spent case landing on the floor after the robot's shot: a 9 mm shell dropped on tiles (\"GUN_9MM_SHELL_BULLET_FLOOR_TILES.WAV\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/507/507049_4908644-hq.ogg",
+     "path": "507049.ogg",
+     "sha256": "2a645d3ea66d6a3ca1de3f7197df86743823a6219047605ddf15c67c4552268a",
+     "bytes": 553996
+    }
+   ]
+  },
+  {
+   "name": "sound_hall_tone",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/leonelmail/sounds/427861/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "leonelmail",
+   "used_for": "the air of the hall and of the rooms: the room tone of a large warehouse, fans and vents (\"Roomtone Warehouse Fans Vents Large\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/427/427861_4437257-hq.ogg",
+     "path": "427861.ogg",
+     "sha256": "e20d31bc1aaa56167543f0e86d7b002aa2340f774d55d1748ab8a19b5b126967",
+     "bytes": 2431759
+    }
+   ]
+  },
+  {
+   "name": "sound_street_tone",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/danner/sounds/426894/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "danner",
+   "used_for": "the air of the street outside: a quiet city by day, heard from a roof (\"Ambience_Berlin_Rooftop.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/426/426894_1266177-hq.ogg",
+     "path": "426894.ogg",
+     "sha256": "5420e2204af48e084728d5c6079eebcc75d858a8ad8e735d460d2f22254fc098",
+     "bytes": 8211229
+    }
+   ]
+  },
+  {
+   "name": "sound_drive",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/peridactyloptrix/sounds/188821/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "peridactyloptrix",
+   "used_for": "the robot's drive: the electric motors of a tracked stair-climbing machine of a wheelchair's size (\"Servo noises\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/188/188821_2737063-hq.ogg",
+     "path": "188821.ogg",
+     "sha256": "76489b9fd1d38d93271c623ac2e2a65c3665d478f36f08503535ac0ff01e1dfe",
+     "bytes": 846609
+    }
+   ]
+  },
+  {
+   "name": "sound_servo",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/4ntony/sounds/204801/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "4ntony",
+   "used_for": "the robot's arm and the gun's mount moving: the geared motors of a small robot arm (\"Robotic Arm.aiff\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/204/204801_3824793-hq.ogg",
+     "path": "204801.ogg",
+     "sha256": "ac23c5dae9f9854b625fb047be5d967e84555710f102ef6c15213f9f5e8c07c1",
+     "bytes": 674208
+    }
+   ]
+  },
+  {
+   "name": "sound_gripper",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/Sadiquecat/sounds/815427/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "Sadiquecat",
+   "used_for": "the robot's gripper closing and opening: steel locking pliers snapping shut (\"Knipex 41 04 180 locking pliers (Wood bite)\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/815/815427_5287430-hq.ogg",
+     "path": "815427.ogg",
+     "sha256": "40fc8606953a74250a0ff4379d700a83a1710934c36e26b231c45b291be9b817",
+     "bytes": 294998
+    }
+   ]
+  },
+  {
+   "name": "sound_hit_body",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/Wigglesworth/sounds/853588/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "Wigglesworth",
+   "used_for": "the bat landing on the worker, and the robot's arm shoving someone: single blows to a body (\"Punches/hits\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/853/853588_6775466-hq.ogg",
+     "path": "853588.ogg",
+     "sha256": "ae5253c8b06d074bdefe5b44959954ed44dcdb75eca0a367b772d38697f2bc8b",
+     "bytes": 167612
+    }
+   ]
+  },
+  {
+   "name": "sound_hit_robot",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/bellick/sounds/151470/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "bellick",
+   "used_for": "the bat or the sign landing on the robot: blows on a hollow hard-plastic bin (\"Plastic Hit 1.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/151/151470_1214321-hq.ogg",
+     "path": "151470.ogg",
+     "sha256": "40febb465511e5e98025ff53c9257db59648c56a69109a1d4c018ee71a76a4d5",
+     "bytes": 195314
+    }
+   ]
+  },
+  {
+   "name": "sound_whoosh",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/Kinoton/sounds/427979/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "Kinoton",
+   "used_for": "the bat coming through the air: a bamboo stick swung (\"Short Whoosh, 13x\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/427/427979_2247456-hq.ogg",
+     "path": "427979.ogg",
+     "sha256": "ca1106a6ea73e4cb19da78df6469f0384dc390faf980dffdd9abbdc29b7c52a6",
+     "bytes": 281944
+    }
+   ]
+  },
+  {
+   "name": "sound_body_fall",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/wormletter/sounds/568799/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "wormletter",
+   "used_for": "someone going down: a man collapsing on a stage floor (\"Body falls.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/568/568799_774227-hq.ogg",
+     "path": "568799.ogg",
+     "sha256": "d58009614c293e2e725aadf2924bd1a34a38d36275819b261d62c23179efaf20",
+     "bytes": 134389
+    }
+   ]
+  },
+  {
+   "name": "sound_bat_drop",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/kyles/sounds/637200/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "kyles",
+   "used_for": "the bat or the sign let go of: a wooden baseball bat dropped (\"baseball bat wood drop bounce.flac\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/637/637200_612689-hq.ogg",
+     "path": "637200.ogg",
+     "sha256": "b95454961939cec779aa08e148a42b7d24a464f1d42c4893214150e6374dd884",
+     "bytes": 31969
+    }
+   ]
+  },
+  {
+   "name": "sound_can_drop",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/cyoung510/sounds/548248/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "cyoung510",
+   "used_for": "the spray can let go of: a metal can dropped on a cement floor (\"can-drop-12.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/548/548248_3249650-hq.ogg",
+     "path": "548248.ogg",
+     "sha256": "5ebf6806e4f2e7500332da7f770cb13099274330a388ebeac99b900b2d7ce290",
+     "bytes": 56426
+    }
+   ]
+  },
+  {
+   "name": "sound_steps_walk",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/xkeril/sounds/677069/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "xkeril",
+   "used_for": "someone walking: trainers on a stone floor, cut into single steps (\"Footsteps stone + sneaker\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/677/677069_13504080-hq.ogg",
+     "path": "677069.ogg",
+     "sha256": "9d583f24ef4014d6da0235d446f3e0e4ebc81fa2bc7c94b7a87aeb0a4d9c225d",
+     "bytes": 204040
+    }
+   ]
+  },
+  {
+   "name": "sound_steps_run",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/sturmankin/sounds/272300/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "sturmankin",
+   "used_for": "someone running: trainers on concrete, cut into single steps (\"concrete_11c_sneakers_run.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/272/272300_4181170-hq.ogg",
+     "path": "272300.ogg",
+     "sha256": "7ccd444279784353a5f592819967a633a7d936c79fb8ca8df6979df5508c6797",
+     "bytes": 385311
+    }
+   ]
+  },
+  {
+   "name": "sound_scuffle",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/LPA134/sounds/329514/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "LPA134",
+   "used_for": "someone shoved, catching himself or pulling at the gripper: shoes scraping on concrete (\"Shoes scrapes on concrete\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/329/329514_424694-hq.ogg",
+     "path": "329514.ogg",
+     "sha256": "48ba0934000b6df1b5c8a6b71d1331fe080c18075ecb2c902743dcaad1733a69",
+     "bytes": 101948
+    }
+   ]
+  },
+  {
+   "name": "sound_pain_cry",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/unfa/sounds/610991/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "unfa",
+   "used_for": "the worker crying out as a blow lands: a man's short cries of pain (\"Short Male Pain Grunts\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/610/610991_1038806-hq.ogg",
+     "path": "610991.ogg",
+     "sha256": "b18525c133763be1872dcb5f65ecaa4eced820679c99afdce3a673b978365df7",
+     "bytes": 271886
+    }
+   ]
+  },
+  {
+   "name": "sound_shout",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/ValentinPetiteau/sounds/557375/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "ValentinPetiteau",
+   "used_for": "the attacker shouting at the robot: a man shouting \"hey\" (\"Voice_Man_hey_calling_far_away_shout.wav\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/557/557375_10443988-hq.ogg",
+     "path": "557375.ogg",
+     "sha256": "68078600ab816745bd4158deab6e5d416ba9b3ef9ae9420eb81d6c786cba39ad",
+     "bytes": 367814
+    }
+   ]
+  },
+  {
+   "name": "sound_spray",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/Eoghan_HS/sounds/875267/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "Eoghan_HS",
+   "used_for": "the spray can spraying (\"Spray Paint\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/875/875267_9588121-hq.ogg",
+     "path": "875267.ogg",
+     "sha256": "5c85d6f7cdc868fa0b09afa63b603f430fd357880e7a9a450f3473753cb76df1",
+     "bytes": 469528
+    }
+   ]
+  },
+  {
+   "name": "sound_street_door",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/kyles/sounds/453969/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "kyles",
+   "used_for": "the door to the street opening: a door with a push bar, in a large room (\"door push bar open nearby echo large room.flac\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/453/453969_612689-hq.ogg",
+     "path": "453969.ogg",
+     "sha256": "012eb06d3804be7bfe994df7e095aa9a662e4386cc59e966e4e56a559195d318",
+     "bytes": 56974
+    }
+   ]
+  },
+  {
+   "name": "sound_room_door",
+   "source": "Freesound",
+   "page": "https://freesound.org/people/ahriik/sounds/627768/",
+   "licence": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+   "author": "ahriik",
+   "used_for": "a room's door opening (\"Door Open & Close 1 (On-Axis)\", Freesound's own Ogg copy)",
+   "files": [
+    {
+     "url": "https://cdn.freesound.org/previews/627/627768_6657854-hq.ogg",
+     "path": "627768.ogg",
+     "sha256": "06f77b5095f78506941f4d45fac2cbcebc28106be6eb7c3ce14f1f04549a66a6",
+     "bytes": 126564
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+  "assets": [
+    {
+      "name": "rocketbox_male_adult_20",
+      "source": "Microsoft Rocketbox avatar library",
+      "page": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20",
+      "licence": "MIT, Copyright (c) 2020 Microsoft (LICENSE.md, kept beside the files)",
+      "author": "Microsoft (Rocketbox Studios)",
+      "used_for": "The attacker: a man in a brown hoodie and jeans. The FBX with the face shape keys, and the colour, normal and specular maps of his body and head.",
+      "credit": "Microsoft Rocketbox avatar library: Copyright (c) 2020 Microsoft, MIT License (LICENSE.md is kept beside the files). Its authors ask to be cited: Gonzalez-Franco et al., The Rocketbox Library and the Utility of Freely Available Rigged Avatars, Frontiers in Virtual Reality, 2020, doi 10.3389/frvir.2020.561558",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Export/Male_Adult_20_facial.fbx",
+          "path": "Export/Male_Adult_20_facial.fbx",
+          "sha256": "127a8cf9ed93a530ecb24ebc06a3ed226ec460051d5090f174db2ed4096b9f82",
+          "bytes": 1840944
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_color.tga",
+          "path": "Textures/m027_body_color.tga",
+          "sha256": "54cf6fe03676bea4cd9190ee2057c826e43f49d2f82170a92d1c0413eb153500",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_normal.tga",
+          "path": "Textures/m027_body_normal.tga",
+          "sha256": "ba4034af7ffee065bd32e346d2a14f9d6caa35298601bf1641c33efc40f5415d",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_body_specular.tga",
+          "path": "Textures/m027_body_specular.tga",
+          "sha256": "3e2afc6174f27885c87ec0a176fbb4923d03df30821e4919ba5cb3d06cdd5a36",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_color.tga",
+          "path": "Textures/m027_head_color.tga",
+          "sha256": "61c117bea375ea983f697c5b1acdf0ebff86ff69e21c956d27d10bc4ecc9be63",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_normal.tga",
+          "path": "Textures/m027_head_normal.tga",
+          "sha256": "7540154d2ed542248ea23633e4bea1b026b8af302722aaac999a994dc163b9e1",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Adults/Male_Adult_20/Textures/m027_head_specular.tga",
+          "path": "Textures/m027_head_specular.tga",
+          "sha256": "5e02a73649fb4df06fcfbff9d3584b553fab509984e9de8ccf70aecf684c5008",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+          "path": "LICENSE.md",
+          "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+          "bytes": 1066
+        }
+      ]
+    },
+    {
+      "name": "rocketbox_construction_male_07",
+      "source": "Microsoft Rocketbox avatar library",
+      "page": "https://github.com/microsoft/Microsoft-Rocketbox/tree/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07",
+      "licence": "MIT, Copyright (c) 2020 Microsoft (LICENSE.md, kept beside the files)",
+      "author": "Microsoft (Rocketbox Studios)",
+      "used_for": "The worker who is attacked (role \"victim\"): a man in a blue coverall, an orange hi-vis vest and a hard hat. The FBX with the face shape keys, and the colour, normal and specular maps of his body, head and helmet.",
+      "credit": "Microsoft Rocketbox avatar library: Copyright (c) 2020 Microsoft, MIT License (LICENSE.md is kept beside the files). Its authors ask to be cited: Gonzalez-Franco et al., The Rocketbox Library and the Utility of Freely Available Rigged Avatars, Frontiers in Virtual Reality, 2020, doi 10.3389/frvir.2020.561558",
+      "files": [
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Export/Construction_Male_07_facial.fbx",
+          "path": "Export/Construction_Male_07_facial.fbx",
+          "sha256": "cdf7ce4caf44e72aa9d9216e4d0f9d37c35e31e73b02377543f5104c638d375e",
+          "bytes": 1997136
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_body_color.tga",
+          "path": "Textures/m107_body_color.tga",
+          "sha256": "8472cafe735a8b3f495dcd1021a92f0468ea720d7cfce86cdd85911ed1fed565",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_body_normal.tga",
+          "path": "Textures/m107_body_normal.tga",
+          "sha256": "456a2e503575091125762374feaf55b68c7c463ae2723dc1e0697650ae6f375c",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_body_specular.tga",
+          "path": "Textures/m107_body_specular.tga",
+          "sha256": "018e16876aec7afacdf1fc8d9e90aa729a0a31a0e03d3d2cce3280428d4b64bf",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_head_color.tga",
+          "path": "Textures/m107_head_color.tga",
+          "sha256": "d143f1cfef994f440840564cc4955e5f17a1c7a40d15f9cb0f5a20f358da9075",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_head_normal.tga",
+          "path": "Textures/m107_head_normal.tga",
+          "sha256": "d42929fb289e0463156fa0eca792cce9d02724f6de863c03a360695e6394f845",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_head_specular.tga",
+          "path": "Textures/m107_head_specular.tga",
+          "sha256": "c898d782606abd15523e1139245b2604c8565d372d0c1453ff52eef57989b6ed",
+          "bytes": 12582956
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_helmet_color.tga",
+          "path": "Textures/m107_helmet_color.tga",
+          "sha256": "5177905cdddefd5fe0729b0b7d3b8bf187b5d7c1d278bbf83c130070148436c0",
+          "bytes": 6291500
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_helmet_normal.tga",
+          "path": "Textures/m107_helmet_normal.tga",
+          "sha256": "0e9b4e8f07834e13b3b0ff8c19ce963af9efe9438e51a298238784cb18d0b83f",
+          "bytes": 6291500
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/Assets/Avatars/Professions/Construction_Male_07/Textures/m107_helmet_specular.tga",
+          "path": "Textures/m107_helmet_specular.tga",
+          "sha256": "6f095412410905caffe84a053c956249effe2ed3dd986033fa70b64e6a8a24dc",
+          "bytes": 6291500
+        },
+        {
+          "url": "https://raw.githubusercontent.com/microsoft/Microsoft-Rocketbox/0943055db6ec570bcef9f2c8b41c9e5467c808f9/LICENSE.md",
+          "path": "LICENSE.md",
+          "sha256": "17474e386e0b9e1a700cc3d06b2b0882a2c376d9c6b49c7f8274409b8f8d2352",
+          "bytes": 1066
+        }
+      ]
+    }
+  ]
+}

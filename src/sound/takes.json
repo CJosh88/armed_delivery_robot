@@ -1,0 +1,137 @@
+{
+ "gunshot": {"loudest": 134, "dies_over": 0.2, "takes": [
+  {"file": "glock17_range/glock17_02.ogg", "from": 7.215, "to": 7.715},
+  {"file": "glock17_range/glock17_02.ogg", "from": 10.13, "to": 10.63}
+ ]},
+ "casing": {"loudest": 70, "takes": [
+  {"file": "sound_casing/507049.ogg", "from": 2.315, "to": 3.14},
+  {"file": "sound_casing/507049.ogg", "from": 6.506, "to": 7.55},
+  {"file": "sound_casing/507049.ogg", "from": 10.957, "to": 11.62},
+  {"file": "sound_casing/507049.ogg", "from": 15.596, "to": 16.35},
+  {"file": "sound_casing/507049.ogg", "from": 19.228, "to": 19.9}
+ ]},
+ "hall_tone": {"loudest": 48, "takes": [
+  {"file": "sound_hall_tone/427861.ogg", "from": 2.0, "to": 122.0}
+ ]},
+ "room_tone": {"loudest": 44, "takes": [
+  {"file": "sound_hall_tone/427861.ogg", "from": 2.0, "to": 122.0}
+ ]},
+ "street_tone": {"loudest": 60, "takes": [
+  {"file": "sound_street_tone/426894.ogg", "from": 146.0, "to": 213.0}
+ ]},
+ "drive": {"loudest": 58, "takes": [
+  {"file": "sound_drive/188821.ogg", "from": 11.3, "to": 18.8}
+ ]},
+ "servo": {"loudest": 56, "dies_over": 0.1, "takes": [
+  {"file": "sound_servo/204801.ogg", "from": 17.29, "to": 18.16},
+  {"file": "sound_servo/204801.ogg", "from": 31.81, "to": 32.47},
+  {"file": "sound_servo/204801.ogg", "from": 32.78, "to": 33.63}
+ ]},
+ "gripper": {"loudest": 72, "takes": [
+  {"file": "sound_gripper/815427.ogg", "from": 9.058, "to": 9.27},
+  {"file": "sound_gripper/815427.ogg", "from": 13.906, "to": 14.16},
+  {"file": "sound_gripper/815427.ogg", "from": 19.713, "to": 19.99}
+ ]},
+ "hit_body": {"loudest": 92, "takes": [
+  {"file": "sound_hit_body/853588.ogg", "from": 0.989, "to": 1.15},
+  {"file": "sound_hit_body/853588.ogg", "from": 2.062, "to": 2.22},
+  {"file": "sound_hit_body/853588.ogg", "from": 3.27, "to": 3.43},
+  {"file": "sound_hit_body/853588.ogg", "from": 8.432, "to": 8.59},
+  {"file": "sound_hit_body/853588.ogg", "from": 9.591, "to": 9.86},
+  {"file": "sound_hit_body/853588.ogg", "from": 10.77, "to": 10.98},
+  {"file": "sound_hit_body/853588.ogg", "from": 12.041, "to": 12.27},
+  {"file": "sound_hit_body/853588.ogg", "from": 13.203, "to": 13.39}
+ ]},
+ "shove": {"loudest": 80, "takes": [
+  {"file": "sound_hit_body/853588.ogg", "from": 8.432, "to": 8.59},
+  {"file": "sound_hit_body/853588.ogg", "from": 9.591, "to": 9.86},
+  {"file": "sound_hit_body/853588.ogg", "from": 10.77, "to": 10.98},
+  {"file": "sound_hit_body/853588.ogg", "from": 12.041, "to": 12.27},
+  {"file": "sound_hit_body/853588.ogg", "from": 13.203, "to": 13.39}
+ ]},
+ "hit_robot": {"loudest": 104, "takes": [
+  {"file": "sound_hit_robot/151470.ogg", "from": 1.133, "to": 1.28},
+  {"file": "sound_hit_robot/151470.ogg", "from": 2.933, "to": 3.06},
+  {"file": "sound_hit_robot/151470.ogg", "from": 4.378, "to": 4.55},
+  {"file": "sound_hit_robot/151470.ogg", "from": 6.245, "to": 6.39},
+  {"file": "sound_hit_robot/151470.ogg", "from": 8.72, "to": 8.85},
+  {"file": "sound_hit_robot/151470.ogg", "from": 10.125, "to": 10.28},
+  {"file": "sound_hit_robot/151470.ogg", "from": 12.168, "to": 12.32},
+  {"file": "sound_hit_robot/151470.ogg", "from": 14.396, "to": 14.53}
+ ]},
+ "whoosh": {"loudest": 66, "takes": [
+  {"file": "sound_whoosh/427979.ogg", "from": 0.28, "to": 0.45},
+  {"file": "sound_whoosh/427979.ogg", "from": 1.32, "to": 1.51},
+  {"file": "sound_whoosh/427979.ogg", "from": 2.33, "to": 2.53},
+  {"file": "sound_whoosh/427979.ogg", "from": 3.46, "to": 3.69},
+  {"file": "sound_whoosh/427979.ogg", "from": 4.7, "to": 4.9},
+  {"file": "sound_whoosh/427979.ogg", "from": 5.79, "to": 5.95},
+  {"file": "sound_whoosh/427979.ogg", "from": 6.83, "to": 7.04},
+  {"file": "sound_whoosh/427979.ogg", "from": 8.0, "to": 8.22}
+ ]},
+ "body_fall": {"loudest": 86, "takes": [
+  {"file": "sound_body_fall/568799.ogg", "from": 0.022, "to": 0.76},
+  {"file": "sound_body_fall/568799.ogg", "from": 3.832, "to": 4.85}
+ ]},
+ "bat_drop": {"loudest": 88, "dies_over": 0.08, "takes": [
+  {"file": "sound_bat_drop/637200.ogg", "from": 0.72, "to": 1.25},
+  {"file": "sound_bat_drop/637200.ogg", "from": 5.088, "to": 5.56}
+ ]},
+ "can_drop": {"loudest": 84, "takes": [
+  {"file": "sound_can_drop/548248.ogg", "from": 0.216, "to": 1.71}
+ ]},
+ "step_walk": {"loudest": 62, "dies_over": 0.1, "takes": [
+  {"file": "sound_steps_walk/677069.ogg", "from": 0.652, "to": 1.11},
+  {"file": "sound_steps_walk/677069.ogg", "from": 1.195, "to": 1.65},
+  {"file": "sound_steps_walk/677069.ogg", "from": 1.812, "to": 2.26},
+  {"file": "sound_steps_walk/677069.ogg", "from": 2.349, "to": 2.8},
+  {"file": "sound_steps_walk/677069.ogg", "from": 2.991, "to": 3.45},
+  {"file": "sound_steps_walk/677069.ogg", "from": 3.577, "to": 4.03},
+  {"file": "sound_steps_walk/677069.ogg", "from": 4.188, "to": 4.64},
+  {"file": "sound_steps_walk/677069.ogg", "from": 4.789, "to": 5.24}
+ ]},
+ "step_run": {"loudest": 70, "dies_over": 0.08, "takes": [
+  {"file": "sound_steps_run/272300.ogg", "from": 1.511, "to": 1.82},
+  {"file": "sound_steps_run/272300.ogg", "from": 1.875, "to": 2.18},
+  {"file": "sound_steps_run/272300.ogg", "from": 2.265, "to": 2.57},
+  {"file": "sound_steps_run/272300.ogg", "from": 2.675, "to": 2.97},
+  {"file": "sound_steps_run/272300.ogg", "from": 3.459, "to": 3.76},
+  {"file": "sound_steps_run/272300.ogg", "from": 3.843, "to": 4.15},
+  {"file": "sound_steps_run/272300.ogg", "from": 5.041, "to": 5.34},
+  {"file": "sound_steps_run/272300.ogg", "from": 5.431, "to": 5.74}
+ ]},
+ "scuffle": {"loudest": 66, "takes": [
+  {"file": "sound_scuffle/329514.ogg", "from": 0.44, "to": 0.82},
+  {"file": "sound_scuffle/329514.ogg", "from": 1.12, "to": 2.18},
+  {"file": "sound_scuffle/329514.ogg", "from": 2.5, "to": 2.93},
+  {"file": "sound_scuffle/329514.ogg", "from": 3.18, "to": 3.55},
+  {"file": "sound_scuffle/329514.ogg", "from": 3.91, "to": 4.93},
+  {"file": "sound_scuffle/329514.ogg", "from": 5.23, "to": 5.65},
+  {"file": "sound_scuffle/329514.ogg", "from": 5.93, "to": 6.32}
+ ]},
+ "pain_cry": {"loudest": 86, "takes": [
+  {"file": "sound_pain_cry/610991.ogg", "from": 2.21, "to": 2.97},
+  {"file": "sound_pain_cry/610991.ogg", "from": 3.6, "to": 4.54},
+  {"file": "sound_pain_cry/610991.ogg", "from": 9.22, "to": 10.17},
+  {"file": "sound_pain_cry/610991.ogg", "from": 12.02, "to": 12.97},
+  {"file": "sound_pain_cry/610991.ogg", "from": 13.38, "to": 15.02},
+  {"file": "sound_pain_cry/610991.ogg", "from": 15.45, "to": 16.66},
+  {"file": "sound_pain_cry/610991.ogg", "from": 20.7, "to": 22.25},
+  {"file": "sound_pain_cry/610991.ogg", "from": 23.18, "to": 23.91}
+ ]},
+ "shout": {"loudest": 94, "takes": [
+  {"file": "sound_shout/557375.ogg", "from": 0.98, "to": 2.21},
+  {"file": "sound_shout/557375.ogg", "from": 4.07, "to": 4.96},
+  {"file": "sound_shout/557375.ogg", "from": 7.72, "to": 8.57}
+ ]},
+ "spray": {"loudest": 64, "takes": [
+  {"file": "sound_spray/875267.ogg", "from": 1.4, "to": 5.6}
+ ]},
+ "street_door": {"loudest": 80, "takes": [
+  {"file": "sound_street_door/453969.ogg", "from": 0.21, "to": 2.01}
+ ]},
+ "room_door": {"loudest": 72, "takes": [
+  {"file": "sound_room_door/627768.ogg", "from": 0.92, "to": 1.84},
+  {"file": "sound_room_door/627768.ogg", "from": 7.37, "to": 8.22}
+ ]}
+}
