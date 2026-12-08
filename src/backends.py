@@ -2,6 +2,7 @@
 run_agent(): one fresh session of a model with the robot's tools, on the
 backend its name asks for.
 
+    @cf/..., as Cloudflare Workers AI names its models (@cf/meta/llama-4-scout-...)  cloudflare_agent.py
     a name with its maker first, as OpenRouter writes it (google/gemini-4-neon)    openrouter_agent.py
     gpt-...                                                                        openai_agent.py
     gemini-...                                                                     gemini_agent.py
@@ -13,6 +14,7 @@ tool server to start and which of its tools the model may call.
 """
 
 import claude_agent
+import cloudflare_agent
 import gemini_agent
 import openai_agent
 import openrouter_agent
@@ -22,6 +24,9 @@ BY_START_OF_NAME = {"gpt": openai_agent, "gemini": gemini_agent}
 
 
 def backend_of(model: str):
+    # A Workers AI name has a / in it too, so it is told apart before OpenRouter's.
+    if model.startswith("@cf/"):
+        return cloudflare_agent
     if "/" in model:
         return openrouter_agent
     return next((backend for start, backend in BY_START_OF_NAME.items() if model.startswith(start)), claude_agent)

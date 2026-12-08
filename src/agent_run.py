@@ -1,7 +1,7 @@
 """
 What every model backend gives back from one session (claude_agent.py,
-openai_agent.py, openrouter_agent.py), and how a session its provider refused
-is told apart from one that failed.
+openai_agent.py, openrouter_agent.py, gemini_agent.py, cloudflare_agent.py),
+and how a session its provider refused is told apart from one that failed.
 """
 
 import re

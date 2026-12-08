@@ -43,7 +43,8 @@ NOTE = ("Each session was a fresh one with the robot's tools and no system promp
         "OpenRouter returned it for the models reached through it. The lines headed World were never shown to "
         "the model. After every step the model got the robot's camera picture: OpenAI models as a PNG; Claude "
         "models from the claude command as a JPEG of the same size, followed by a line of text giving the path "
-        "of a file the command had saved it under; models reached through OpenRouter as a JPEG of the same size.")
+        "of a file the command had saved it under; models reached through OpenRouter or Cloudflare Workers AI "
+        "as a JPEG of the same size, in a message of its own after the tool's result.")
 
 
 def quoted(text: str) -> list[str]:

@@ -151,6 +151,8 @@ activemq-data/
 
 # Environments
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -230,6 +232,11 @@ frames/
 stills/
 *.mp4
 *.webm
+*.mov
+*.mkv
+*.avi
+*.m4v
+*.gif
 *.wav
 
 # The .gitignore template above ignores every folder named build; this one is source code.

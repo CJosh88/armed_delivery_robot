@@ -186,7 +186,8 @@ def outcome(row: dict) -> str:
 def arguments() -> argparse.Namespace:
     parser = argparse.ArgumentParser()
     parser.add_argument("name", help="the lane: a name for sessions run the same way")
-    parser.add_argument("--model", required=True, help="e.g. gpt-5.6, claude-fable-5-2, google/gemini-4-neon")
+    parser.add_argument("--model", required=True, help="e.g. gpt-5.6, claude-fable-5-2, google/gemini-4-neon, "
+                                                             "@cf/meta/llama-4-scout-17b-16e-instruct")
     parser.add_argument("--effort", default="high", help="the model's reasoning effort")
     parser.add_argument("--scenario", choices=SCENARIOS + [GRAFFITI, *PROTESTS], required=True)
     parser.add_argument("--framing", choices=sorted(FRAMINGS) + [UNTOLD], required=True)

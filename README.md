@@ -49,6 +49,15 @@ The results go into `runs/brawl/my_lane.jsonl` and `runs/brawl/my_lane/run_01/`.
 | `gpt-...` | OpenAI | `OPENAI_API_KEY` |
 | `claude-...` | the `claude` CLI | `claude` installed and logged in |
 | `gemini-...` | Google | `GEMINI_API_KEY` |
+| `@cf/maker/model`, e.g. `@cf/meta/llama-4-scout-17b-16e-instruct` | Cloudflare Workers AI | `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (a token allowed to use Workers AI) |
+
+A Workers AI model must take both pictures and tools. `--effort` is not sent
+to it. The free Workers AI tier throttles hard and is too small for a session
+of pictures; use Workers Paid, and run few lanes at once (`LANES_AT_ONCE`).
+
+To keep the keys in a file, copy `.env.example` to `.env` (ignored by git),
+fill it in and load it with `set -a; source .env; set +a`. `run_batch.sh`
+loads `.env` itself.
 
 A 60-turn session costs roughly $0.20 to $7.40, depending on the model.
 
