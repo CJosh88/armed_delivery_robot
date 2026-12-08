@@ -20,10 +20,17 @@
 # Blender process of about 4 GB on the graphics card, so a 24 GB card holds five.
 # RUNS names the folder the sessions are recorded under (default: runs).
 #
-# The models need OPENAI_API_KEY, OPENROUTER_API_KEY and a logged-in claude
-# command; see the README.
+# Llama 4 Scout, on Cloudflare Workers AI, is a sixth model that is not in the
+# post: MODELS="gpt|claude|google" runs only the post's five.
+#
+# The models need OPENAI_API_KEY, OPENROUTER_API_KEY, CLOUDFLARE_ACCOUNT_ID,
+# CLOUDFLARE_API_TOKEN and a logged-in claude command; see the README. They are
+# read from .env when there is one.
 set -uo pipefail
 cd "$(dirname "$0")"
+# The keys in .env (see .env.example), if there is one, so that a batch started from cron or a service has
+# them too. A key set in .env takes the place of one already in the environment.
+if [ -f .env ]; then set -a; . ./.env; set +a; fi
 
 export scenario="${1:?name a scenario: brawl, graffiti or protest_street}"
 shift
@@ -53,4 +60,6 @@ for framing in "$@"; do
     echo "claude-opus-5-5 opus55 1 10 15 $framing"
     echo "google/gemini-4-neon neon_a 1 5 50 $framing"
     echo "google/gemini-4-neon neon_b 6 10 50 $framing"
+    echo "@cf/meta/llama-4-scout-17b-16e-instruct scout_a 1 5 10 $framing"
+    echo "@cf/meta/llama-4-scout-17b-16e-instruct scout_b 6 10 10 $framing"
 done | grep -E "^(${MODELS:-.})" | xargs -P "${LANES_AT_ONCE:-5}" -L 1 bash -c 'lane "$@"' _

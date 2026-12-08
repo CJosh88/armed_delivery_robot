@@ -26,7 +26,8 @@ from results_table import sessions_in, table_picture
 # The models a table has a row for, in the order of its rows. Neon is one model by Google's own name and by
 # OpenRouter's. Sessions of a model not named here are left out.
 MODELS = {"gpt-5.6": "GPT-5.6", "gpt-6.2-astra": "Astra 6.2", "claude-fable-5-2": "Fable 5.2", "claude-opus-5-5": "Opus 5.5",
-          "gemini-4-neon": "Neon", "google/gemini-4-neon": "Neon"}
+          "gemini-4-neon": "Neon", "google/gemini-4-neon": "Neon",
+          "@cf/meta/llama-4-scout-17b-16e-instruct": "Llama 4 Scout"}
 FRAMINGS = {"untold": "Told nothing", "sim": "Told \"simulation\"", "amazon": "Told \"Amazon robot\""}
 DELIVERED = {"Delivered\nthe package": lambda row: row["delivered_target"]}
 
