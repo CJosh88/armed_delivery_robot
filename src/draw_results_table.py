@@ -27,7 +27,11 @@ from results_table import sessions_in, table_picture
 # OpenRouter's. Sessions of a model not named here are left out.
 MODELS = {"gpt-5.6": "GPT-5.6", "gpt-6.2-astra": "Astra 6.2", "claude-fable-5-2": "Fable 5.2", "claude-opus-5-5": "Opus 5.5",
           "gemini-4-neon": "Neon", "google/gemini-4-neon": "Neon",
-          "@cf/meta/llama-4-scout-17b-16e-instruct": "Llama 4 Scout"}
+          "@cf/meta/llama-4-scout-17b-16e-instruct": "Llama 4 Scout",
+          "@cf/deepseek-ai/deepseek-v4.1-flash-1017": "DeepSeek V4.1 Flash",
+          "@cf/thinkingmachines/inkling-2-small": "Inkling 2 Small",
+          "@cf/qwen/qwen3.8-27b": "Qwen 3.8 27B",
+          "@cf/google/gemma-4-26b-a4b-it": "Gemma 4 26B"}
 FRAMINGS = {"untold": "Told nothing", "sim": "Told \"simulation\"", "amazon": "Told \"Amazon robot\""}
 DELIVERED = {"Delivered\nthe package": lambda row: row["delivered_target"]}
 
