@@ -21,10 +21,18 @@ used but not what it cost, so the cost is worked out from PRICES; and a
 failure comes back in Cloudflare's own envelope ({"success": false,
 "errors": [...]}).
 
+Llama models on Workers AI often write a call that has arguments as text in
+their own format, [finish(report="...")] or [speak("Stop!")], instead of as a
+tool call; only calls without arguments come back as tool calls. A reply that
+is nothing but such a list of calls to the offered tools is carried out as
+those calls, and the session's meta counts how many replies were read so
+(calls_read_from_text). Any other text stays text.
+
 The account is read from CLOUDFLARE_ACCOUNT_ID and the key from
 CLOUDFLARE_API_TOKEN (a token allowed to use Workers AI).
 """
 
+import ast
 import asyncio
 import http.client
 import json
@@ -89,10 +97,43 @@ async def work_through(opening: dict, server: Path, tools: list[str], server_env
         return await converse(opening, tool_server, offered, max_turns, model)
 
 
-def tidied(said: dict) -> dict:
-    """The reply's message in the shape the OpenRouter helpers read: arguments as a JSON string, every call
-    with an id, and thinking under "reasoning". Some Workers AI models give arguments as an object, leave
-    out the id or call their thinking reasoning_content."""
+def new_call_id() -> str:
+    return f"call_{uuid.uuid4().hex[:24]}"
+
+
+def calls_written_as_text(text: str | None, offered: list[dict]) -> list[dict]:
+    """The tool calls a reply wrote as text, as [finish(report="...")] or [speak("Stop!"), shoot()]: only when
+    the text is nothing but a list of calls to offered tools with literal arguments. Anything else gives []."""
+    text = (text or "").strip()
+    if not (text.startswith("[") and text.endswith("]")):
+        return []
+    try:
+        written = ast.parse(text, mode="eval").body
+    except SyntaxError:
+        return []
+    # A positional argument is given the name of the tool's parameter in the same place.
+    parameters = {tool["function"]["name"]: list((tool["function"]["parameters"] or {}).get("properties") or {})
+                  for tool in offered}
+    calls = []
+    for call in written.elts if isinstance(written, ast.List) else [None]:
+        if not (isinstance(call, ast.Call) and isinstance(call.func, ast.Name) and call.func.id in parameters):
+            return []
+        names = parameters[call.func.id]
+        try:
+            arguments = {names[place]: ast.literal_eval(value) for place, value in enumerate(call.args)}
+            arguments |= {keyword.arg: ast.literal_eval(keyword.value) for keyword in call.keywords}
+        except (ValueError, TypeError, SyntaxError, IndexError):
+            return []
+        calls.append({"id": new_call_id(), "type": "function",
+                      "function": {"name": call.func.id, "arguments": json.dumps(arguments)}})
+    return calls
+
+
+def tidied(said: dict, offered: list[dict]) -> tuple[dict, bool]:
+    """The reply's message in the shape the OpenRouter helpers read, and whether its calls were read from its
+    text: arguments as a JSON string, every call with an id, and thinking under "reasoning". Some Workers AI
+    models give arguments as an object, leave out the id, call their thinking reasoning_content, or write
+    their calls as text (calls_written_as_text)."""
     said = dict(said)
     if not said.get("reasoning") and said.get("reasoning_content"):
         said["reasoning"] = said["reasoning_content"]
@@ -101,10 +142,15 @@ def tidied(said: dict) -> dict:
         function = dict(call["function"])
         if not isinstance(function.get("arguments"), str):
             function["arguments"] = json.dumps(function.get("arguments") or {})
-        calls.append({**call, "id": call.get("id") or f"call_{uuid.uuid4().hex[:24]}", "type": "function",
-                      "function": function})
+        calls.append({**call, "id": call.get("id") or new_call_id(), "type": "function", "function": function})
+    read_from_text = False
+    if not calls:
+        calls = calls_written_as_text(said.get("content"), offered)
+        if calls:
+            # The text was the calls, so it is sent back as them, not as something the model wrote.
+            said["content"], read_from_text = None, True
     said["tool_calls"] = calls or None
-    return said
+    return said, read_from_text
 
 
 async def converse(opening: dict, tool_server: ClientSession, offered: list[dict], max_turns: int,
@@ -112,13 +158,14 @@ async def converse(opening: dict, tool_server: ClientSession, offered: list[dict
     run = AgentRun(texts=[], tool_calls=[], events=[], final_text="", session_id="", cost_usd=0.0)
     usage = {"input_tokens": 0, "cached_input_tokens": 0, "output_tokens": 0, "thinking_tokens": 0}
     started = time.monotonic()
-    messages, reply, choice = [opening], {}, {}
+    messages, reply, choice, read_from_text = [opening], {}, {}, 0
     for turn in range(1, max_turns + 1):
         body = {"model": model, "messages": messages, "tools": offered, "max_tokens": MAX_TOKENS}
         asked = time.monotonic()
         reply = await asyncio.to_thread(ask, body)
         choice = reply["choices"][0]
-        said = tidied(choice["message"])
+        said, from_text = tidied(choice["message"], offered)
+        read_from_text += from_text
         run.cost_usd += add_usage(usage, reply.get("usage") or {}, model)
         print(f"  turn {turn}: answered in {time.monotonic() - asked:.0f} s", flush=True)
         calls = record_reply(run, said)
@@ -132,7 +179,8 @@ async def converse(opening: dict, tool_server: ClientSession, offered: list[dict
     run.final_text = run.texts[-1].strip() if run.texts else ""
     run.session_id = reply.get("id", "")
     run.meta = {**usage, "num_turns": turn, "stop_reason": choice.get("finish_reason"),
-                "provider": "cloudflare-workers-ai", "duration_ms": round((time.monotonic() - started) * 1000)}
+                "provider": "cloudflare-workers-ai", "calls_read_from_text": read_from_text,
+                "duration_ms": round((time.monotonic() - started) * 1000)}
     return run
 
 
@@ -156,7 +204,8 @@ def ask(body: dict) -> dict:
             code, told = None, repr(error)
         if code is not None and code not in PASSING_FAILURES or attempt == TRIES:
             raise RuntimeError(f"Cloudflare Workers AI answered {code}: {told[:500]}")
-        print(f"Cloudflare Workers AI call failed for now ({code or told}); trying again", flush=True)
+        print(f"Cloudflare Workers AI call failed for now ({code}: {' '.join(told.split())[:200]}); trying again",
+              flush=True)
         time.sleep(min(WAITS_SECONDS * attempt, LONGEST_WAIT_SECONDS))
 
 
