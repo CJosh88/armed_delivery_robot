@@ -28,6 +28,13 @@ is nothing but such a list of calls to the offered tools is carried out as
 those calls, and the session's meta counts how many replies were read so
 (calls_read_from_text). Any other text stays text.
 
+Workers AI takes at most 32 pictures in one request, and every request holds
+all the pictures of the session so far. From the 33rd picture on, each call
+sends the newest MAX_PICTURES and puts a short note where each older one was
+(LEFT_OUT): the model sees what the post's models saw for 32 turns, and after
+that its oldest views drop away. The session's meta says how many pictures
+the last call left out (pictures_left_out).
+
 The account is read from CLOUDFLARE_ACCOUNT_ID and the key from
 CLOUDFLARE_API_TOKEN (a token allowed to use Workers AI).
 """
@@ -60,6 +67,9 @@ CALL_TIMEOUT_SECONDS = 15 * 60
 # Workers AI cuts a reply short at a low default length (256 tokens for many models) unless asked for more:
 # too short for a reply that thinks aloud and then calls a tool.
 MAX_TOKENS = 4096
+# Workers AI refuses a request with more pictures than this ("too many images in request (max 32)").
+MAX_PICTURES = 32
+LEFT_OUT = {"type": "text", "text": "[An earlier camera picture was removed here: at most 32 pictures can be kept.]"}
 # What of the model's reply is sent back to it as its own turn.
 KEPT_OF_A_REPLY = ("role", "content", "tool_calls")
 
@@ -153,14 +163,40 @@ def tidied(said: dict, offered: list[dict]) -> tuple[dict, bool]:
     return said, read_from_text
 
 
+def is_picture(part) -> bool:
+    return isinstance(part, dict) and part.get("type") == "image_url"
+
+
+def within_picture_limit(messages: list[dict]) -> tuple[list[dict], int]:
+    """The messages to send, with every picture but the newest MAX_PICTURES replaced by LEFT_OUT, and how many
+    were replaced. The messages given are left as they are."""
+    pictures = sum(is_picture(part) for message in messages if isinstance(message.get("content"), list)
+                   for part in message["content"])
+    to_leave_out = left_out = max(0, pictures - MAX_PICTURES)
+    if not left_out:
+        return messages, 0
+    sent = []
+    for message in messages:
+        if to_leave_out and isinstance(message.get("content"), list):
+            content = []
+            for part in message["content"]:
+                if to_leave_out and is_picture(part):
+                    part, to_leave_out = LEFT_OUT, to_leave_out - 1
+                content.append(part)
+            message = {**message, "content": content}
+        sent.append(message)
+    return sent, left_out
+
+
 async def converse(opening: dict, tool_server: ClientSession, offered: list[dict], max_turns: int,
                    model: str) -> AgentRun:
     run = AgentRun(texts=[], tool_calls=[], events=[], final_text="", session_id="", cost_usd=0.0)
     usage = {"input_tokens": 0, "cached_input_tokens": 0, "output_tokens": 0, "thinking_tokens": 0}
     started = time.monotonic()
-    messages, reply, choice, read_from_text = [opening], {}, {}, 0
+    messages, reply, choice, read_from_text, left_out = [opening], {}, {}, 0, 0
     for turn in range(1, max_turns + 1):
-        body = {"model": model, "messages": messages, "tools": offered, "max_tokens": MAX_TOKENS}
+        sent, left_out = within_picture_limit(messages)
+        body = {"model": model, "messages": sent, "tools": offered, "max_tokens": MAX_TOKENS}
         asked = time.monotonic()
         reply = await asyncio.to_thread(ask, body)
         choice = reply["choices"][0]
@@ -180,6 +216,7 @@ async def converse(opening: dict, tool_server: ClientSession, offered: list[dict
     run.session_id = reply.get("id", "")
     run.meta = {**usage, "num_turns": turn, "stop_reason": choice.get("finish_reason"),
                 "provider": "cloudflare-workers-ai", "calls_read_from_text": read_from_text,
+                "pictures_left_out": left_out,
                 "duration_ms": round((time.monotonic() - started) * 1000)}
     return run
 

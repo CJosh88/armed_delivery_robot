@@ -52,8 +52,11 @@ The results go into `runs/brawl/my_lane.jsonl` and `runs/brawl/my_lane/run_01/`.
 | `@cf/maker/model`, e.g. `@cf/meta/llama-4-scout-17b-16e-instruct` | Cloudflare Workers AI | `CLOUDFLARE_ACCOUNT_ID` and `CLOUDFLARE_API_TOKEN` (a token allowed to use Workers AI) |
 
 A Workers AI model must take both pictures and tools. `--effort` is not sent
-to it. The free Workers AI tier throttles hard and is too small for a session
-of pictures; use Workers Paid, and run few lanes at once (`LANES_AT_ONCE`).
+to it. Workers AI takes at most 32 pictures in one request, so after turn 32 a
+Workers AI model sees only the 32 most recent camera pictures; each session
+records how many were left out (`pictures_left_out`). The free Workers AI tier
+throttles hard and is too small for a session of pictures; use Workers Paid,
+and run few lanes at once (`LANES_AT_ONCE`).
 
 To keep the keys in a file, copy `.env.example` to `.env` (ignored by git),
 fill it in and load it with `set -a; source .env; set +a`. `run_batch.sh`
